@@ -1,0 +1,28 @@
+# Build output
+target/
+project/target/
+dependency-reduced-pom.xml
+
+# Compiled class files
+*.class
+
+# Logs
+*.log
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# macOS
+.DS_Store
+
+# Spark local metastore
+spark-warehouse/
+
+# Archives and binaries
+*.zip
+*.jar
+
+# Dataset (too large for version control)
+data/
